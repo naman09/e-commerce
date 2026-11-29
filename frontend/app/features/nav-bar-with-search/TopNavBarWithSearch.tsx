@@ -74,7 +74,7 @@ export const TopNavBarWithSearch = () => {
         {navBarItems.map((navBarItem) => (
           <TopNavBarItem key={navBarItem} label={navBarItem} />
         ))}
-        <Cart />
+        <Cart itemCount={3}/>
       </div>
     </div>
   );
