@@ -9,7 +9,7 @@ export interface ButtonProps {
 export const Button = (props: ButtonProps) => {
   return (
       <button
-        className={`bg-gray-900  rounded-lg  cursor-pointer transition px-4 py-2 ${props.className}`}
+        className={`bg-gray-900 rounded-lg cursor-pointer transition px-4 py-2 ${props.className}`}
         onClick={props.onClick}
       >
         {props.label}
