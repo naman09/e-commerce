@@ -33,13 +33,13 @@ const deliveryOptions = [
 ];
 
 const ratingOptions = [
-    "4 stars &amp; up", "3 stars &amp; up"
+    "4 stars & up", "3 stars & up"
 ];
 
 export const LeftSideBar = () => {
 
     return (
-        <div className="border border-gray-200 p-2 rounded-sm">
+        <div className="border border-gray-200 py-5 px-5 rounded-2xl flex flex-col gap-3">
             <div>
                 <span className="font-semibold">Brand</span>
                 {brands.map(brand =>
@@ -54,28 +54,28 @@ export const LeftSideBar = () => {
                     // TODO: implement show more accordion if count is more than 5
                 )}
             </div>
-            <hr/>
-            <div className="flex flex-col gap-2">
+            <hr className="border-gray-300"/>
+            <div className="flex flex-col gap-3">
                 <span className="font-semibold">Price</span>
 
                 <div className="flex items-center gap-2">
-                <input 
-                    id="min"
-                    type="number"
-                    name="min"
-                    placeholder="&#8377; Min"
-                    className="outline-none border border-gray-500 rounded-md p-2"
-                />
-                
-                <span>-</span>
+                    <input 
+                        id="min"
+                        type="number"
+                        name="min"
+                        placeholder="&#8377; Min"
+                        className="outline-none border border-gray-500 rounded-md p-2 w-25"
+                    />
+                    
+                    <span>-</span>
 
-                <input 
-                    id="max"
-                    type="number"
-                    name="max"
-                    placeholder="&#8377; Max"
-                    className="outline-none border border-gray-500 rounded-md p-2"
-                />
+                    <input 
+                        id="max"
+                        type="number"
+                        name="max"
+                        placeholder="&#8377; Max"
+                        className="outline-none border border-gray-500 rounded-md p-2 w-25"
+                    />
                 </div>
                 <button
                     className="border border-gray-900 rounded-lg cursor-pointer transition px-4 py-2 font-semibold"
@@ -83,11 +83,12 @@ export const LeftSideBar = () => {
                     Apply
                 </button>
             </div>
-
-            <hr />
             
-            <div>
-                <span className="font-semibold">Customer Ratings</span>
+            <div className="flex flex-col gap-2">
+                <div className="font-semibold flex items-center">
+                    <div>Customer rating</div> 
+                    <hr className="flex-1 border-gray-300"/>
+                </div>
                 {ratingOptions.map(ratingOption => 
                     <div key={ratingOption} className="flex items-center gap-2">
                         <input 
@@ -100,10 +101,11 @@ export const LeftSideBar = () => {
                 )}
             </div>
 
-            <hr />
-
-            <div>
-                <span className="font-semibold">Delivery Options</span>
+            <div className="flex flex-col gap-2">
+                <div className="font-semibold flex items-center">
+                    <div>Delivery</div> 
+                    <hr className="flex-1 border-gray-300"/> 
+                </div>
                 {deliveryOptions.map(deliveryOption => 
                     <div key={deliveryOption} className="flex items-center gap-2">
                         <input 

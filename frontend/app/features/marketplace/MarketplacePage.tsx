@@ -11,8 +11,10 @@ export default function MarketplacePage() {
         <h1>Ads</h1>
         <h1>Deals</h1>
         <h1>Top Side Filters</h1>
-        <LeftSideBar />
-        <ProductListingGrid />
+        <div className="flex">
+          <LeftSideBar />
+          <ProductListingGrid />
+        </div>
         <h1>Sponsor/Ads</h1>
         <h1>Product List Grid</h1>
         <h1>Pagination</h1>
