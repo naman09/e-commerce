@@ -35,7 +35,7 @@ export const TopNavBarWithSearch = () => {
   }
 
   return (
-    <div className="flex justify-between sticky top-0 z-10 px-10 py-2 gap-2 bg-gray-900 text-white mb-2">
+    <div className="flex justify-between sticky top-0 z-10 px-10 py-2 gap-2 bg-gray-900 text-white">
       <div className="flex items-center">
         <img
           src="/app/assets/images/blue-whale-icon.png"

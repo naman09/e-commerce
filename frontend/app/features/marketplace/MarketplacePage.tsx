@@ -1,3 +1,4 @@
+import { FreshDeals } from "../fresh-deals/FreshDeals";
 import { TopNavBarWithSearch } from "../nav-bar-with-search/TopNavBarWithSearch";
 import { LeftSideBar } from "./LeftSidebar";
 import { ProductListingGrid } from "./ProductListingGrid";
@@ -6,10 +7,10 @@ export default function MarketplacePage() {
   return (
     <>
       <TopNavBarWithSearch />
-      <div className="m-10">
+      <div className="p-10 bg-gray-50">
         <h1>Sub navigation bar</h1>
         <h1>Ads</h1>
-        <h1>Deals</h1>
+        <FreshDeals />
         <h1>Top Side Filters</h1>
         <div className="flex">
           <LeftSideBar />
